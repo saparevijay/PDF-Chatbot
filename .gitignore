@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# FAISS Index Files
+*.faiss
+*.pkl
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
